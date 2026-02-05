@@ -1,0 +1,209 @@
+{
+  "root": "/Users/quartershots/Source/sixthsense",
+  "files": [
+    {
+      "path": "commands/self-learn.md",
+      "tokens": 309,
+      "size_bytes": 1202,
+      "hash": "5a872f8d6c43"
+    },
+    {
+      "path": "docs/.cartographer.json",
+      "tokens": 0,
+      "size_bytes": 0,
+      "hash": "e3b0c44298fc"
+    },
+    {
+      "path": "docs/CODEBASE_MAP.md",
+      "tokens": 1916,
+      "size_bytes": 7032,
+      "hash": "fc1e315d4107"
+    },
+    {
+      "path": "hooks/settings.example.json",
+      "tokens": 46,
+      "size_bytes": 154,
+      "hash": "b69f8a2ab974"
+    },
+    {
+      "path": "src/backport-learnings.py",
+      "tokens": 1500,
+      "size_bytes": 6280,
+      "hash": "fa7415fcf0c5"
+    },
+    {
+      "path": "src/extract-learnings.py",
+      "tokens": 4177,
+      "size_bytes": 18775,
+      "hash": "abf1512323d3"
+    },
+    {
+      "path": "src/score-learnings.py",
+      "tokens": 1149,
+      "size_bytes": 4519,
+      "hash": "c81c140849d1"
+    },
+    {
+      "path": "src/self-learn.sh",
+      "tokens": 1239,
+      "size_bytes": 4053,
+      "hash": "18d70e9afceb"
+    },
+    {
+      "path": "src/synthesize-learnings.py",
+      "tokens": 1827,
+      "size_bytes": 7690,
+      "hash": "96ce0edaf995"
+    },
+    {
+      "path": ".gitignore",
+      "tokens": 88,
+      "size_bytes": 247,
+      "hash": "9297d2fecd61"
+    },
+    {
+      "path": "install.sh",
+      "tokens": 1485,
+      "size_bytes": 5218,
+      "hash": "2825b4dfe595"
+    },
+    {
+      "path": "LICENSE",
+      "tokens": 221,
+      "size_bytes": 1080,
+      "hash": "5e421fac627e"
+    },
+    {
+      "path": "README.md",
+      "tokens": 4405,
+      "size_bytes": 19160,
+      "hash": "ebe98a3e1ade"
+    }
+  ],
+  "directories": [
+    "commands",
+    "docs",
+    "hooks",
+    "src"
+  ],
+  "total_tokens": 18362,
+  "total_files": 13,
+  "skipped": [],
+  "merkle": {
+    "root_hash": "85d943a821c3",
+    "tree": {
+      "commands/self-learn.md": {
+        "hash": "5a872f8d6c43",
+        "tokens": 309,
+        "type": "file"
+      },
+      "commands": {
+        "hash": "cc2cb2563270",
+        "children": [
+          "commands/self-learn.md"
+        ],
+        "type": "dir"
+      },
+      "docs/.cartographer.json": {
+        "hash": "e3b0c44298fc",
+        "tokens": 0,
+        "type": "file"
+      },
+      "docs/CODEBASE_MAP.md": {
+        "hash": "fc1e315d4107",
+        "tokens": 1916,
+        "type": "file"
+      },
+      "docs": {
+        "hash": "67180c2b4899",
+        "children": [
+          "docs/.cartographer.json",
+          "docs/CODEBASE_MAP.md"
+        ],
+        "type": "dir"
+      },
+      "hooks/settings.example.json": {
+        "hash": "b69f8a2ab974",
+        "tokens": 46,
+        "type": "file"
+      },
+      "hooks": {
+        "hash": "d82cef9d7b01",
+        "children": [
+          "hooks/settings.example.json"
+        ],
+        "type": "dir"
+      },
+      "src/backport-learnings.py": {
+        "hash": "fa7415fcf0c5",
+        "tokens": 1500,
+        "type": "file"
+      },
+      "src/extract-learnings.py": {
+        "hash": "abf1512323d3",
+        "tokens": 4177,
+        "type": "file"
+      },
+      "src/score-learnings.py": {
+        "hash": "c81c140849d1",
+        "tokens": 1149,
+        "type": "file"
+      },
+      "src/self-learn.sh": {
+        "hash": "18d70e9afceb",
+        "tokens": 1239,
+        "type": "file"
+      },
+      "src/synthesize-learnings.py": {
+        "hash": "96ce0edaf995",
+        "tokens": 1827,
+        "type": "file"
+      },
+      "src": {
+        "hash": "14b9a0bba0b0",
+        "children": [
+          "src/backport-learnings.py",
+          "src/extract-learnings.py",
+          "src/score-learnings.py",
+          "src/self-learn.sh",
+          "src/synthesize-learnings.py"
+        ],
+        "type": "dir"
+      },
+      ".gitignore": {
+        "hash": "9297d2fecd61",
+        "tokens": 88,
+        "type": "file"
+      },
+      "install.sh": {
+        "hash": "2825b4dfe595",
+        "tokens": 1485,
+        "type": "file"
+      },
+      "LICENSE": {
+        "hash": "5e421fac627e",
+        "tokens": 221,
+        "type": "file"
+      },
+      "README.md": {
+        "hash": "ebe98a3e1ade",
+        "tokens": 4405,
+        "type": "file"
+      },
+      "/": {
+        "hash": "85d943a821c3",
+        "children": [
+          "commands",
+          "docs",
+          "hooks",
+          "src",
+          ".gitignore",
+          "install.sh",
+          "LICENSE",
+          "README.md"
+        ],
+        "type": "dir"
+      }
+    }
+  }
+}

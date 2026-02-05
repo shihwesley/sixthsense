@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "type": "command",
+        "command": "python3 .claude/hooks/extract-learnings.py"
+      }
+    ]
+  }
+}
